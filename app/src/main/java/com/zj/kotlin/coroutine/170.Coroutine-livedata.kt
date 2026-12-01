@@ -32,7 +32,7 @@ class Demo170Activity : AppCompatActivity(R.layout.activity_demo170) {
         //使用liveData{}扩展函数,处理一些需要转换的耗时操作
 
         val liveData1 = MutableLiveData<Int>()
-        val transLiveData = Transformations.map(liveData1) {
+        val transLiveData = liveData1.map {
             //此处是在主线程中执行, 如果要做一些耗时操作,可以使用下面的liveData{}扩展函数
             //....
             it.toString()

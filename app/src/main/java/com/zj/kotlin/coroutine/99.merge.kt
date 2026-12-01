@@ -1,9 +1,9 @@
 package com.zj.kotlin.coroutine
 
 import android.os.Bundle
+import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
-import kotlinx.android.synthetic.main.activity_demo1.*
 import kotlinx.coroutines.*
 
 /**
@@ -20,6 +20,9 @@ class Demo99Activity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_demo1)
+
+        val btn1 = findViewById<Button>(R.id.btn1)
+        val btn2 = findViewById<Button>(R.id.btn2)
 
         btn1.setOnClickListener {
             lifecycleScope.launch {
