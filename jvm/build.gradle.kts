@@ -18,6 +18,6 @@ kotlin {
 
 dependencies {
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar"))))
-    implementation(libs.jvm.coroutines)
+    implementation(libs.kotlinx.coroutines.core)
     implementation(libs.junit)
 }
